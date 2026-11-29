@@ -17,7 +17,8 @@ from a terminal or a CI/CD pipeline, and open in GUI Test Studio to edit it visu
 - **Report and ship it**: a bug report as a PDF, a workbook or a Jira issue (only once you agree), a runner test for a CI
   machine, and the command and pipeline piece for GitLab, Azure DevOps, Jenkins, TeamCity or GitHub Actions.
 - **Web apps on every browser and device**: Chrome, Edge and Firefox, phones, tablets and desktop sizes.
-- **From a Figma design**: a test made from a design exported with GUI Test Studio's Figma plugin.
+- **From a Figma design**: a test made from a design exported with GUI Test Studio's Figma plugin, then the clicks
+  and typing a user does on each screen, added by asking Claude.
 
 ## Requirements
 
@@ -70,11 +71,11 @@ Support: [guiteststudio.com/support](https://www.guiteststudio.com/support) · s
 
 ## Licence and trademarks
 
-This plugin is proprietary software of GUI Test Studio SARL, not open source: you may install and use it only with
+This plugin is proprietary software of GUI Test Studio, not open source: you may install and use it only with
 GUI Test Studio, as its [LICENSE](LICENSE) says.
-GUI Test Studio itself is proprietary software of GUI Test Studio SARL, used under its own licence agreement
+GUI Test Studio itself is proprietary software of GUI Test Studio, used under its own licence agreement
 ([terms](https://www.guiteststudio.com/terms)). "GUI Test Studio", "GUI Test Runner-Recorder", the GTS logo and the
-GTS Engine + AI are trademarks of GUI Test Studio SARL. Claude is a trademark of Anthropic; this plugin is
+GTS Engine + AI are trademarks of GUI Test Studio. Claude is a trademark of Anthropic; this plugin is
 published by GUI Test Studio and is not made or endorsed by Anthropic.
 
-© 2026 GUI Test Studio SARL. All rights reserved.
+© 2026 GUI Test Studio. All rights reserved.
