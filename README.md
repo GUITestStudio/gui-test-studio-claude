@@ -16,6 +16,12 @@ from a terminal or a CI/CD pipeline, and open in GUI Test Studio to edit it visu
   Claude lists the changes and asks before anything is written.
 - **Report and ship it**: a bug report as a PDF, a workbook or a Jira issue (only once you agree), a runner test for a CI
   machine, and the command and pipeline piece for GitLab, Azure DevOps, Jenkins, TeamCity or GitHub Actions.
+- **From a specification**: Claude reads it and proposes the tests that verify its requirements. You approve them, it
+  records each one, and you see which requirements pass, fail or have no test. Only a person confirms that a test
+  verifies a requirement.
+- **Add visual checks to the tests you already have**: Claude compares two screenshots, or the screen with a reference
+  picture, with the same comparison a test uses. It says what changed, outlines it and keeps the evidence, with no test
+  to record.
 - **Web apps on every browser and device**: Chrome, Edge and Firefox, phones, tablets and desktop sizes.
 - **From a Figma design**: a test made from a design exported with GUI Test Studio's Figma plugin, then the clicks
   and typing a user does on each screen, added by asking Claude.
@@ -48,8 +54,13 @@ or a paid plan, the plugin does nothing. A skill tells Claude when to use it. Ev
   was created from a prompt and through which kind of AI assistant app). Never a test, a screenshot, a prompt or
   anything you type. See the [privacy policy](https://www.guiteststudio.com/privacy); the switch is under Preferences,
   General, Privacy in either application.
-- **An AI provider**, only when you turn AI Smart Verification on in GUI Test Studio and choose OpenAI or Anthropic
-  with your own key: the two pictures of a visual check that failed, to explain the difference.
+- **An AI provider**, only with a cloud provider (OpenAI unless you choose Anthropic or a local model in GUI Test
+  Studio) and your own key, kept there or in the environment, and only when AI Smart Verification is on, or a run or a
+  comparison asks for it (`ai_verification`): the two pictures that differ, or the
+  part of the screen a failed text check looked at, so the AI can judge the difference.
+- **Claude itself** receives what the tools answer, as with any tool: the words, and the pictures an answer shows, such as
+  a screenshot or the outlined differences. `compare_images` and `save_screenshot` take `pictures: false` to leave them
+  out.
 
 Nothing is sent anywhere else.
 
