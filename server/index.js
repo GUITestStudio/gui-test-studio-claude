@@ -51,7 +51,7 @@ function answerNotInstalled() {
   const message =
     `GUI Test Studio is not installed on this computer, so no test can be created or run yet. ` +
     `Tell the person to install it first from ${DOWNLOAD_URL} (give them this link), start it and sign in ` +
-    `with a GUI Test Studio account on its free trial or a paid plan, then ask again. Nothing else needs to be set up.`;
+    `with a GUI Test Studio account on its Free plan or a paid plan, then ask again. Nothing else needs to be set up.`;
   let buffer = '';
   const write = (object) => process.stdout.write(JSON.stringify(object) + '\n');
   process.stdin.setEncoding('utf8');
