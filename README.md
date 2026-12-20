@@ -32,7 +32,7 @@ from a terminal or a CI/CD pipeline, and open in GUI Test Studio to edit it visu
 - **GUI Test Studio installed**, from [guiteststudio.com/download](https://www.guiteststudio.com/download). The
   plugin finds its program `gts-mcp.exe` where the installer put it; nothing else to set up.
 - **Node.js 18 or later** on the PATH ([nodejs.org](https://nodejs.org)), which starts the plugin's small launcher.
-- **A GUI Test Studio account** on its free trial or a paid plan, signed in on this computer. Without one, every tool
+- **A GUI Test Studio account** on its Free plan or a paid plan, signed in on this computer. Without one, every tool
   answers with how to sign in, and nothing else runs.
 
 Works in **Claude Code** (the terminal and its VS Code and JetBrains extensions) and in **Cowork** sessions that run on
@@ -43,13 +43,13 @@ your computer. A local tool like this one does not run in claude.ai chat on the 
 The plugin holds one small launcher (`server/index.js`, readable here): it finds `gts-mcp.exe`, the program GUI Test
 Studio's installer puts on your computer, and hands Claude's connection over to it. When GUI Test Studio is not
 installed, Claude is told to send you to [guiteststudio.com/download](https://www.guiteststudio.com/download) first, and
-nothing runs. The plugin contains none of GUI Test Studio itself: without it installed and an account on its free trial
+nothing runs. The plugin contains none of GUI Test Studio itself: without it installed and an account on its Free plan
 or a paid plan, the plugin does nothing. A skill tells Claude when to use it. Everything the tools do happens in that program:
 
 - **On your computer**: it moves the mouse, types and reads your screen (the windows' accessibility information, the
   page of a browser it opened, the screen's picture) to perform and check the test's steps, and writes the test files
   where you choose.
-- **guiteststudio.com**: it checks that you are signed in with a valid trial or plan, whether a newer version of GUI
+- **guiteststudio.com**: it checks that you are signed in with a valid plan, whether a newer version of GUI
   Test Studio is published, and, unless you turn them off, sends anonymous usage statistics (for example that a test
   was created from a prompt and through which kind of AI assistant app). Never a test, a screenshot, a prompt or
   anything you type. See the [privacy policy](https://www.guiteststudio.com/privacy); the switch is under Preferences,

@@ -13,7 +13,8 @@ WinAppDriver or anything else) and never ask for access to a folder. The tools s
 1. Call `status` first. It says whether GUI Test Studio is ready on this computer and signed in, and what to do
    when it is not.
 2. Call `start_recording` with what the test is about: the screen, an app (running, or a program to start), an
-   area, a web page in a browser, or a phone.
+   area, a web page in a browser, or a phone (an Android phone plugged in, or an iPhone or iPad shown by a
+   mirroring app of the person's own: name its window).
 3. Do the steps with the action tools (`click`, `type_text`, `press_keys`, `scroll`, `drag`, `wait`), looking at
    the screen with `screenshot` and `read_screen` between them.
 4. Check what matters with the verify tools (`verify_text`, `verify_value`, `verify_visual`, `verify_count`,
